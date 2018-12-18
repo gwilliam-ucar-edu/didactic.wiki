@@ -1,4 +1,4 @@
-Welcome to the citools wiki!
+Welcome to the didactic wiki!
 
 Many documents in the wiki are generated automatically when a change is
 committed. These documents are simply snapshots of each script's 
